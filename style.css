@@ -1,0 +1,145 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 10px;
+    padding: 20px;
+    background-color: #caa956;
+}
+
+header {
+    background-color: #333;
+    color: rgb(51, 185, 173);
+    padding: 20px;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 36px;
+    color: rgb(47, 218, 38);
+}
+header h3 {
+    margin: 5px 0 0;
+    font-size: 20px;
+    color: rgb(186, 29, 29);
+}
+header p {
+    margin: 5px 0 0;
+    font-size: 18px;
+    color: rgb(9, 216, 248);
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+.navbar {
+    background-color: #333;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+.navbar a:hover {
+    background-color: #555;
+}
+input,
+select,
+textarea {
+    font-size: 16px;
+    max-width: 100%;
+}
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+section {
+    margin: 20px 0;
+    padding: 20px;
+    background-color: #b0c7b5;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(13, 13, 217, 0.1);
+}
+section h2 {
+    margin-top: 0;
+    background-color: #d1d418;
+    color: rgb(12, 12, 12);
+    padding: 10px;
+    border-radius: 5px;
+}
+section[id="about"] p {
+    color: #20159a;
+    margin-bottom: 20px;
+}
+section[id="projects"] {
+    background-color: #16bae4;
+    margin-bottom: 20px;
+}
+section[id="hobbies"] {
+    background-color: #e4b016;
+    margin-bottom: 20px;
+}
+section[id="skills"] {
+    background-color: #1c9a37;
+    margin-bottom: 20px;
+}
+section[id="education"] {
+    background-color: #b45588;
+    color: #060606;
+    margin-bottom: 20px;
+}
+section[id="experience"] {
+    background-color: #e41616;
+    margin-bottom: 20px;
+}
+section[id="student-information"] {
+    background-color: #877ca0;
+    margin-bottom: 20px;
+    color: #0e0e0e;
+}
+section[id="contact"] {
+    background-color: #baacac;
+    margin-bottom: 20px;
+}
+section table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #0ef375;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+button:hover {
+    background-color: #4e12da;
+}
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
